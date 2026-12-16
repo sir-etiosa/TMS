@@ -1,0 +1,227 @@
+[
+  {
+    "id": "merchant_1",
+    "name": "Mama Nkechi Stores",
+    "city": "Aba",
+    "state": "Abia",
+    "bankId": "bank_zenith",
+    "terminalCount": 3,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_2",
+    "name": "Bolu Pharmacy",
+    "city": "Ikeja",
+    "state": "Lagos",
+    "bankId": "bank_access",
+    "terminalCount": 3,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_3",
+    "name": "Chuks Agent Point",
+    "city": "Yaba",
+    "state": "Lagos",
+    "bankId": "bank_uba",
+    "terminalCount": 3,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_4",
+    "name": "Kano Mart Ltd",
+    "city": "Onitsha",
+    "state": "Anambra",
+    "bankId": "bank_firstbank",
+    "terminalCount": 3,
+    "kycStatus": "pending"
+  },
+  {
+    "id": "merchant_5",
+    "name": "Yaba Fuel Station",
+    "city": "Kano",
+    "state": "Kano",
+    "bankId": "bank_ecobank",
+    "terminalCount": 3,
+    "kycStatus": "rejected"
+  },
+  {
+    "id": "merchant_6",
+    "name": "Greenfield Supermarket",
+    "city": "Enugu",
+    "state": "Enugu",
+    "bankId": "bank_globus",
+    "terminalCount": 3,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_7",
+    "name": "Lekki Electronics",
+    "city": "Ibadan",
+    "state": "Oyo",
+    "bankId": "bank_zenith",
+    "terminalCount": 3,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_8",
+    "name": "Sunrise Bakery",
+    "city": "Port Harcourt",
+    "state": "Rivers",
+    "bankId": "bank_access",
+    "terminalCount": 3,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_9",
+    "name": "Royal Suites Hotel",
+    "city": "Abuja",
+    "state": "FCT",
+    "bankId": "bank_uba",
+    "terminalCount": 3,
+    "kycStatus": "pending"
+  },
+  {
+    "id": "merchant_10",
+    "name": "Ajah Fashion House",
+    "city": "Benin City",
+    "state": "Edo",
+    "bankId": "bank_firstbank",
+    "terminalCount": 3,
+    "kycStatus": "rejected"
+  },
+  {
+    "id": "merchant_11",
+    "name": "Coastal Seafood Market",
+    "city": "Aba",
+    "state": "Abia",
+    "bankId": "bank_ecobank",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_12",
+    "name": "Victoria Island Bookshop",
+    "city": "Ikeja",
+    "state": "Lagos",
+    "bankId": "bank_globus",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_13",
+    "name": "Ikoyi Wine Bar",
+    "city": "Yaba",
+    "state": "Lagos",
+    "bankId": "bank_zenith",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_14",
+    "name": "Surulere Auto Parts",
+    "city": "Onitsha",
+    "state": "Anambra",
+    "bankId": "bank_access",
+    "terminalCount": 2,
+    "kycStatus": "pending"
+  },
+  {
+    "id": "merchant_15",
+    "name": "Garki Pharmacy",
+    "city": "Kano",
+    "state": "Kano",
+    "bankId": "bank_uba",
+    "terminalCount": 2,
+    "kycStatus": "rejected"
+  },
+  {
+    "id": "merchant_16",
+    "name": "Wuse Market Stall 12",
+    "city": "Enugu",
+    "state": "Enugu",
+    "bankId": "bank_firstbank",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_17",
+    "name": "Ogui Road Electronics",
+    "city": "Ibadan",
+    "state": "Oyo",
+    "bankId": "bank_ecobank",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_18",
+    "name": "New Haven Provisions",
+    "city": "Port Harcourt",
+    "state": "Rivers",
+    "bankId": "bank_globus",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_19",
+    "name": "GRA Boutique",
+    "city": "Abuja",
+    "state": "FCT",
+    "bankId": "bank_zenith",
+    "terminalCount": 2,
+    "kycStatus": "pending"
+  },
+  {
+    "id": "merchant_20",
+    "name": "Challenge Mini Mart",
+    "city": "Benin City",
+    "state": "Edo",
+    "bankId": "bank_access",
+    "terminalCount": 2,
+    "kycStatus": "rejected"
+  },
+  {
+    "id": "merchant_21",
+    "name": "Oluyole Hardware",
+    "city": "Aba",
+    "state": "Abia",
+    "bankId": "bank_uba",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_22",
+    "name": "Bodija Fresh Produce",
+    "city": "Ikeja",
+    "state": "Lagos",
+    "bankId": "bank_firstbank",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_23",
+    "name": "Trans Amadi Supplies",
+    "city": "Yaba",
+    "state": "Lagos",
+    "bankId": "bank_ecobank",
+    "terminalCount": 2,
+    "kycStatus": "verified"
+  },
+  {
+    "id": "merchant_24",
+    "name": "Rumuola Pharmacy",
+    "city": "Onitsha",
+    "state": "Anambra",
+    "bankId": "bank_globus",
+    "terminalCount": 2,
+    "kycStatus": "pending"
+  },
+  {
+    "id": "merchant_25",
+    "name": "Eliozu Fast Food",
+    "city": "Kano",
+    "state": "Kano",
+    "bankId": "bank_zenith",
+    "terminalCount": 2,
+    "kycStatus": "rejected"
+  }
+]

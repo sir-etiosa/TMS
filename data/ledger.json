@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ledger_1",
+    "date": "2026-12-15T11:13:50.034Z",
+    "debit": 6030018,
+    "credit": 6030018,
+    "balanced": true,
+    "description": "Daily settlement batch"
+  },
+  {
+    "id": "ledger_2",
+    "date": "2026-12-14T11:13:50.034Z",
+    "debit": 3145058,
+    "credit": 3145058,
+    "balanced": true,
+    "description": "Switch reconciliation"
+  },
+  {
+    "id": "ledger_3",
+    "date": "2026-12-13T11:13:50.034Z",
+    "debit": 7286655,
+    "credit": 7286655,
+    "balanced": true,
+    "description": "Merchant payout batch"
+  },
+  {
+    "id": "ledger_4",
+    "date": "2026-12-12T11:13:50.034Z",
+    "debit": 4989437,
+    "credit": 4989437,
+    "balanced": true,
+    "description": "Manual adjustment"
+  },
+  {
+    "id": "ledger_5",
+    "date": "2026-12-11T11:13:50.034Z",
+    "debit": 3626554,
+    "credit": 3626554,
+    "balanced": true,
+    "description": "Daily settlement batch"
+  },
+  {
+    "id": "ledger_6",
+    "date": "2026-12-10T11:13:50.034Z",
+    "debit": 3190350,
+    "credit": 3190350,
+    "balanced": true,
+    "description": "Switch reconciliation"
+  },
+  {
+    "id": "ledger_7",
+    "date": "2026-12-09T11:13:50.034Z",
+    "debit": 5253887,
+    "credit": 5253887,
+    "balanced": true,
+    "description": "Merchant payout batch"
+  },
+  {
+    "id": "ledger_8",
+    "date": "2026-12-08T11:13:50.034Z",
+    "debit": 4981276,
+    "credit": 4981276,
+    "balanced": true,
+    "description": "Manual adjustment"
+  },
+  {
+    "id": "ledger_9",
+    "date": "2026-12-07T11:13:50.034Z",
+    "debit": 6096549,
+    "credit": 6096549,
+    "balanced": true,
+    "description": "Daily settlement batch"
+  },
+  {
+    "id": "ledger_10",
+    "date": "2026-12-06T11:13:50.034Z",
+    "debit": 5030636,
+    "credit": 5030636,
+    "balanced": true,
+    "description": "Switch reconciliation"
+  },
+  {
+    "id": "ledger_11",
+    "date": "2026-12-05T11:13:50.034Z",
+    "debit": 7894595,
+    "credit": 7894595,
+    "balanced": true,
+    "description": "Merchant payout batch"
+  },
+  {
+    "id": "ledger_12",
+    "date": "2026-12-04T11:13:50.034Z",
+    "debit": 5863323,
+    "credit": 5863323,
+    "balanced": true,
+    "description": "Manual adjustment"
+  },
+  {
+    "id": "ledger_13",
+    "date": "2026-12-03T11:13:50.034Z",
+    "debit": 6196701,
+    "credit": 6196701,
+    "balanced": true,
+    "description": "Daily settlement batch"
+  },
+  {
+    "id": "ledger_14",
+    "date": "2026-12-02T11:13:50.034Z",
+    "debit": 3594296,
+    "credit": 3594296,
+    "balanced": true,
+    "description": "Switch reconciliation"
+  },
+  {
+    "id": "ledger_15",
+    "date": "2026-12-01T11:13:50.034Z",
+    "debit": 8763775,
+    "credit": 8763775,
+    "balanced": true,
+    "description": "Merchant payout batch"
+  }
+]

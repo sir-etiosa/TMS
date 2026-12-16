@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dispute_1",
+    "transactionId": "txn_15",
+    "reason": "Customer disputes charge",
+    "status": "open",
+    "amount": 148089,
+    "raisedAt": "2026-12-03T11:13:50.034Z"
+  },
+  {
+    "id": "dispute_2",
+    "transactionId": "txn_51",
+    "reason": "Duplicate charge",
+    "status": "under_review",
+    "amount": 73408,
+    "raisedAt": "2026-12-01T11:13:50.034Z"
+  },
+  {
+    "id": "dispute_3",
+    "transactionId": "txn_64",
+    "reason": "Service not rendered",
+    "status": "resolved",
+    "amount": 203621,
+    "raisedAt": "2026-12-05T11:13:50.034Z"
+  },
+  {
+    "id": "dispute_4",
+    "transactionId": "txn_69",
+    "reason": "Fraud suspected",
+    "status": "rejected",
+    "amount": 312112,
+    "raisedAt": "2026-12-07T11:13:50.034Z"
+  },
+  {
+    "id": "dispute_5",
+    "transactionId": "txn_91",
+    "reason": "Customer disputes charge",
+    "status": "open",
+    "amount": 261467,
+    "raisedAt": "2026-12-15T11:13:50.034Z"
+  },
+  {
+    "id": "dispute_6",
+    "transactionId": "txn_93",
+    "reason": "Duplicate charge",
+    "status": "under_review",
+    "amount": 56626,
+    "raisedAt": "2026-12-11T11:13:50.034Z"
+  },
+  {
+    "id": "dispute_7",
+    "transactionId": "txn_99",
+    "reason": "Service not rendered",
+    "status": "resolved",
+    "amount": 205261,
+    "raisedAt": "2026-12-06T11:13:50.034Z"
+  },
+  {
+    "id": "dispute_8",
+    "transactionId": "txn_104",
+    "reason": "Fraud suspected",
+    "status": "rejected",
+    "amount": 23499,
+    "raisedAt": "2026-12-14T11:13:50.034Z"
+  }
+]

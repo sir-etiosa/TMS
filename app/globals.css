@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #150f2e;
+  --ink-raised: #1b1640;
+  --ink-border: #2e2558;
+  --ink-text: #ffffff;
+  --ink-text-dim: #a9a3cf;
+
+  --accent: #3e8ef7;
+  --accent-strong: #2c6fe0;
+  --accent-soft: #eaf2fe;
+  --accent-2: #7b61ff;
+  --accent-2-soft: #f1edff;
+
+  --surface: #f6f5fc;
+  --card: #ffffff;
+  --border: #e7e5f3;
+  --text: #1c1333;
+  --text-muted: #6b6683;
+
+  --ok: #16a34a;
+  --ok-soft: #ecfdf3;
+  --warn: #ca8a04;
+  --warn-soft: #fef9c3;
+  --bad: #dc2626;
+  --bad-soft: #fee2e2;
+  --bad-strong: #7f1d1d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #0f0c21;
+    --card: #171231;
+    --border: #2a2350;
+    --text: #edebfa;
+    --text-muted: #9089b3;
+    --accent-soft: #1c1542;
+    --accent-2-soft: #241b4d;
+
+    --ok-soft: #10281c;
+    --warn-soft: #2c2406;
+    --bad-soft: #341218;
+  }
+}
+
+/* Explicit overrides win over the OS media query in both directions —
+   this is what the top-right toggle flips. */
+:root[data-theme="dark"] {
+  --surface: #0f0c21;
+  --card: #171231;
+  --border: #2a2350;
+  --text: #edebfa;
+  --text-muted: #9089b3;
+  --accent-soft: #1c1542;
+  --accent-2-soft: #241b4d;
+
+  --ok-soft: #10281c;
+  --warn-soft: #2c2406;
+  --bad-soft: #341218;
+}
+
+:root[data-theme="light"] {
+  --surface: #f6f5fc;
+  --card: #ffffff;
+  --border: #e7e5f3;
+  --text: #1c1333;
+  --text-muted: #6b6683;
+  --accent-soft: #eaf2fe;
+  --accent-2-soft: #f1edff;
+
+  --ok-soft: #ecfdf3;
+  --warn-soft: #fef9c3;
+  --bad-soft: #fee2e2;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-raised: var(--ink-raised);
+  --color-ink-border: var(--ink-border);
+  --color-ink-text: var(--ink-text);
+  --color-ink-text-dim: var(--ink-text-dim);
+
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-2: var(--accent-2);
+  --color-accent-2-soft: var(--accent-2-soft);
+
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-bad-strong: var(--bad-strong);
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+body {
+  background: var(--surface);
+  color: var(--text);
+}
+
+* {
+  border-color: var(--border);
+}
+
+@keyframes pill-spike {
+  0% {
+    transform: scale(1);
+    opacity: 0.25;
+  }
+  35% {
+    transform: scale(1.22);
+    opacity: 0.5;
+  }
+  70% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+.animate-pill-spike {
+  animation: pill-spike 2.8s cubic-bezier(0.3, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pill-spike {
+    animation: none;
+  }
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--text);
+  -webkit-box-shadow: 0 0 0px 1000px var(--surface) inset;
+  transition: background-color 9999s ease-in-out 0s;
+}

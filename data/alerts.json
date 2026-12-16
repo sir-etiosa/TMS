@@ -1,0 +1,37 @@
+[
+  {
+    "id": "alert_stuck",
+    "title": "Stuck in processing",
+    "sub": "Pending for over an hour",
+    "count": "6",
+    "severity": "warn"
+  },
+  {
+    "id": "alert_keyfail",
+    "title": "Key exchange failures",
+    "sub": "Terminals in the last hour",
+    "count": "5",
+    "severity": "bad"
+  },
+  {
+    "id": "alert_offline",
+    "title": "Offline for 7+ days",
+    "sub": "Flag for field retrieval",
+    "count": "6",
+    "severity": "bad"
+  },
+  {
+    "id": "alert_battery",
+    "title": "Low battery or paper",
+    "sub": "Reported on last heartbeat",
+    "count": "5",
+    "severity": "warn"
+  },
+  {
+    "id": "alert_ledger",
+    "title": "Ledger out of balance",
+    "sub": "Debits and credits agree",
+    "count": "Off",
+    "severity": "ok"
+  }
+]

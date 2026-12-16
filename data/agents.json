@@ -1,0 +1,62 @@
+[
+  {
+    "id": "agent_1",
+    "name": "Adaeze Field Ops",
+    "merchantsManaged": 6,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_2",
+    "name": "Tunde Agent Network",
+    "merchantsManaged": 5,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_3",
+    "name": "Northern Aggregators Co",
+    "merchantsManaged": 4,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_4",
+    "name": "Delta Merchant Services",
+    "merchantsManaged": 2,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_5",
+    "name": "Lagos Island Agents",
+    "merchantsManaged": 3,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_6",
+    "name": "Midwest POS Partners",
+    "merchantsManaged": 3,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_7",
+    "name": "Eastern Aggregation Hub",
+    "merchantsManaged": 3,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_8",
+    "name": "Capital Terminal Agents",
+    "merchantsManaged": 5,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_9",
+    "name": "Riverside Agent Group",
+    "merchantsManaged": 2,
+    "terminalsDeployed": 6
+  },
+  {
+    "id": "agent_10",
+    "name": "Savannah Merchant Network",
+    "merchantsManaged": 5,
+    "terminalsDeployed": 6
+  }
+]

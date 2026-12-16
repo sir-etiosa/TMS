@@ -1,0 +1,38 @@
+[
+  {
+    "id": "user_1",
+    "name": "Etios King",
+    "email": "etiosakings@gmail.com",
+    "passwordHash": "9daf935444afe679884b8740c07d1ef2:b4d822a4e7332affe21b0f9994935e70c058da396fe7af7355509aa633b122532f4c331fc339bf79670aa2a2b6903472070fa510fa7931c9a5c0c08e80b2cd14",
+    "role": "SUPER_ADMIN",
+    "status": "active",
+    "lastLoginAt": "2026-12-15T11:01:50.200Z"
+  },
+  {
+    "id": "user_2",
+    "name": "Ifeoma N.",
+    "email": "ifeoma.ops@jetsoftpay.com",
+    "passwordHash": "e381e2b3e52607e2bb7fae2816f6ac27:a53ae03d210c5f4134fa294bcbdb3655de8afcb494eb2dc1b05fdda710d51240f9b698a3568afa5f5a2a2664a7c61cb40e6ae0ee07507f604fc33521a3c38446",
+    "role": "OPS_MANAGER",
+    "status": "active",
+    "lastLoginAt": "2026-12-15T08:53:50.364Z"
+  },
+  {
+    "id": "user_3",
+    "name": "Musa K.",
+    "email": "musa.support@jetsoftpay.com",
+    "passwordHash": "402d8088ed62a60ce8a373df2f48f32b:3f27ac641464af6fb19fe7b298a668cd817dccf5b991b7751c59f204503c948f902d9e803f5e77c9dfb6fdb21db7a19f6e5c6a0380992fd589746a3c41f75a06",
+    "role": "SUPPORT_AGENT",
+    "status": "active",
+    "lastLoginAt": "2026-12-14T11:13:50.514Z"
+  },
+  {
+    "id": "user_4",
+    "name": "Grace E.",
+    "email": "grace.finance@jetsoftpay.com",
+    "passwordHash": "19ff6f192900e97430fdc56bd5f96177:150117f859adc376b627aa6e59179e9e111d5b23ed03343d11566b8a8daa587807c3fd9f73b448ba46137b1232383d41d3cb8c7f38af60d99066923b28107939",
+    "role": "FINANCE",
+    "status": "suspended",
+    "lastLoginAt": "2026-11-25T11:13:50.654Z"
+  }
+]

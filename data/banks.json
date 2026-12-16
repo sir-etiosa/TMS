@@ -1,0 +1,70 @@
+[
+  {
+    "id": "bank_zenith",
+    "name": "Zenith Bank",
+    "tidPrefixes": [
+      "2057"
+    ],
+    "terminalCount": 10,
+    "txnCount": 25,
+    "value": 5606801,
+    "approvalRate": 92
+  },
+  {
+    "id": "bank_access",
+    "name": "Access Bank",
+    "tidPrefixes": [
+      "2044",
+      "2063"
+    ],
+    "terminalCount": 10,
+    "txnCount": 25,
+    "value": 5651358,
+    "approvalRate": 92
+  },
+  {
+    "id": "bank_uba",
+    "name": "UBA",
+    "tidPrefixes": [
+      "2033"
+    ],
+    "terminalCount": 10,
+    "txnCount": 25,
+    "value": 6197605,
+    "approvalRate": 88
+  },
+  {
+    "id": "bank_firstbank",
+    "name": "First Bank",
+    "tidPrefixes": [
+      "2011"
+    ],
+    "terminalCount": 10,
+    "txnCount": 25,
+    "value": 6234810,
+    "approvalRate": 88
+  },
+  {
+    "id": "bank_ecobank",
+    "name": "Ecobank",
+    "tidPrefixes": [
+      "2050",
+      "2056"
+    ],
+    "terminalCount": 10,
+    "txnCount": 25,
+    "value": 5484125,
+    "approvalRate": 88
+  },
+  {
+    "id": "bank_globus",
+    "name": "Globus Bank",
+    "tidPrefixes": [
+      "2101"
+    ],
+    "terminalCount": 10,
+    "txnCount": 25,
+    "value": 5222917,
+    "approvalRate": 96
+  }
+]

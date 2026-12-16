@@ -1,0 +1,37 @@
+[
+  {
+    "id": "switch_nibss",
+    "name": "NIBSS NIP",
+    "uptimePct": 99.2,
+    "avgResponseMs": 640,
+    "state": "Healthy"
+  },
+  {
+    "id": "switch_interswitch",
+    "name": "Interswitch",
+    "uptimePct": 97.8,
+    "avgResponseMs": 910,
+    "state": "Healthy"
+  },
+  {
+    "id": "switch_upsl",
+    "name": "UPSL",
+    "uptimePct": 95.1,
+    "avgResponseMs": 1200,
+    "state": "Slow"
+  },
+  {
+    "id": "switch_globus",
+    "name": "Globus Transfer API",
+    "uptimePct": 97,
+    "avgResponseMs": 1600,
+    "state": "Slow"
+  },
+  {
+    "id": "switch_wema",
+    "name": "Wema Direct",
+    "uptimePct": 41,
+    "avgResponseMs": 923,
+    "state": "Failing"
+  }
+]

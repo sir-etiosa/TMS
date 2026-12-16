@@ -1,0 +1,40 @@
+[
+  {
+    "id": "role_super_admin",
+    "name": "SUPER_ADMIN",
+    "label": "Super Admin",
+    "permissions": [
+      "*"
+    ]
+  },
+  {
+    "id": "role_ops_manager",
+    "name": "OPS_MANAGER",
+    "label": "Ops Manager",
+    "permissions": [
+      "terminals:write",
+      "transactions:read",
+      "merchants:read"
+    ]
+  },
+  {
+    "id": "role_support_agent",
+    "name": "SUPPORT_AGENT",
+    "label": "Support Agent",
+    "permissions": [
+      "terminals:read",
+      "transactions:read",
+      "disputes:write"
+    ]
+  },
+  {
+    "id": "role_finance",
+    "name": "FINANCE",
+    "label": "Finance",
+    "permissions": [
+      "settlement:read",
+      "settlement:write",
+      "reconciliation:read"
+    ]
+  }
+]

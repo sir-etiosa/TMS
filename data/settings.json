@@ -1,0 +1,10 @@
+{
+  "orgName": "Jet Soft Pay",
+  "supportEmail": "support@jetsoftpay.com",
+  "timezone": "Africa/Lagos",
+  "notifyEmail": true,
+  "notifySms": true,
+  "notifyWebhook": false,
+  "webhookUrl": "",
+  "apiKeyMasked": "jsp_live_••••••••••••7f2a"
+}
