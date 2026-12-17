@@ -1,7 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { THEME_STORAGE_KEY, type Theme } from "@/lib/theme/constants";
+import {
+  THEME_MODE_STORAGE_KEY,
+  THEME_STORAGE_KEY,
+  type Theme,
+} from "@/lib/theme/constants";
 import { SunIcon } from "@/components/icons/SunIcon";
 import { MoonIcon } from "@/components/icons/MoonIcon";
 
@@ -29,6 +33,7 @@ export function ThemeToggle() {
     const next: Theme = theme === "light" ? "dark" : "light";
     document.documentElement.setAttribute("data-theme", next);
     localStorage.setItem(THEME_STORAGE_KEY, next);
+    localStorage.setItem(THEME_MODE_STORAGE_KEY, "manual");
     setTheme(next);
   }
 
