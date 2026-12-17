@@ -1,7 +1,7 @@
 [
   {
     "id": "user_1",
-    "name": "Etios King",
+    "name": "Etiosa King",
     "email": "etiosakings@gmail.com",
     "passwordHash": "9daf935444afe679884b8740c07d1ef2:b4d822a4e7332affe21b0f9994935e70c058da396fe7af7355509aa633b122532f4c331fc339bf79670aa2a2b6903472070fa510fa7931c9a5c0c08e80b2cd14",
     "role": "SUPER_ADMIN",
@@ -34,5 +34,14 @@
     "role": "FINANCE",
     "status": "suspended",
     "lastLoginAt": "2026-11-25T11:13:50.654Z"
+  },
+  {
+    "id": "user_5",
+    "name": "Adebayo Ologunja",
+    "email": "adebayo.ologunja@jetsoftpay.com",
+    "passwordHash": "0bcf3778b5866a687e1b74028e31eb5c:8987f62efcb968abf011f6b9815f76b1e572582b6f6b752921e1d8d779e1323c8c925073cd9845e4ed71fc8557884a1f6c63309ce53bae2473ff515c4c1bcce6",
+    "role": "SUPER_ADMIN",
+    "status": "active",
+    "lastLoginAt": null
   }
 ]
